@@ -47,6 +47,13 @@ body:
       placeholder: 26.302.2
     validations:
       required: true
+  - type: checkboxes
+    id: neoforge
+    attributes:
+      label: NeoForge
+      description: Tick this if you play on NeoForge instead of Fabric. You can leave the Fabric API and Fabric Loader fields below empty then.
+      options:
+        - label: I am using NeoForge
   - type: input
     id: fabric_api_version
     attributes:
